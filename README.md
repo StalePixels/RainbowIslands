@@ -4,7 +4,17 @@ Rainbow Islands for the ZX Spectrum, the 1989 version of Taito's arcade game by 
 
 Bub has to climb to the top of every island before the water rises. He makes rainbows: to walk on, to catch enemies under, and to find what is hidden.
 
-![Rainbows over a castle](docs/screenshots/castle.png)
+<img src="docs/screenshots/castle.png" width="256" height="192" alt="Bub makes rainbows between the towers of Insect Island"> <img src="docs/screenshots/night.png" width="256" height="192" alt="Two rainbows over a night island, with a crystal in the panel"> <img src="docs/screenshots/pipes.png" width="256" height="192" alt="Orange platforms in front of dark pipes, with enemies and rainbows">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Rainbow Islands Enhancer](https://spun.nextbestnetwork.com/catalogue/j3dx6j). On a Next with SPUN:
+
+```
+.spun get j3dx6j
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/j3dx6j/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/rainbow_islands](https://www.stalepixels.com/dev/spooge/rainbow_islands/).
 
 ## What you need
 
